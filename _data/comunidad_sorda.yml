@@ -12,11 +12,7 @@ categorias:
   - Cultura Sorda
   - Historia
   - Vida universitaria
-videos:
-  - titulo: "[Título del video]"
-    categoria: Curiosidades
-    youtube: ""
-    duracion: ""
+videos: []
 podcast:
   nombre: Historias que se señan
   descripcion: Un espacio para visibilizar las vivencias y los aportes de las

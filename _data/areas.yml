@@ -1,13 +1,15 @@
-video_bienvenida: "https://youtu.be/389Lrrosx8o"
-video_bienvenida_archivo: "/assets/video/secciones/repositorio.mp4"
+video_bienvenida: https://youtu.be/389Lrrosx8o
+video_bienvenida_archivo: /assets/video/secciones/repositorio.mp4
 bienvenida_texto: Señas de términos académicos organizadas por área y subárea.
 areas:
   - nombre: Ingeniería
     subareas:
-      - Matemáticas
-      - Cálculo
       - Electrónica
-  - nombre: Licenciaturas
-    subareas:
-      - Pedagogía
-      - Didáctica
+      - Comunicación y Señales
+      - Conceptos
+  - subareas:
+      - Matemáticas fundamentales
+      - Cálculo Diferencial
+      - Cálculo Integral
+      - Cálculo Vectorial
+    nombre: Matemática
