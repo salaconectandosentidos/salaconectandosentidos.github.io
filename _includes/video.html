@@ -1,14 +1,16 @@
 {%- comment -%}
   Reproductor de video en LSC.
   Uso: {% include video.html id=page.video titulo="Bienvenida en LSC" %}
+  Muestra la miniatura del video con el botón de reproducir (sin el título, el canal
+  ni los botones de YouTube); al pulsarlo se carga el reproductor.
   Si no hay video todavía, muestra un recuadro "video pendiente".
 {%- endcomment -%}
 {%- include yt-id.html valor=include.id -%}
 {%- assign v_titulo = include.titulo | default: "Video en LSC" -%}
 {%- if yt_id != "" -%}
 <div class="video {{ include.clase }}">
-  <iframe src="https://www.youtube-nocookie.com/embed/{{ yt_id }}?rel=0" title="{{ v_titulo | escape }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen {% if include.dataattr %}{{ include.dataattr }}{% endif %}></iframe>
-  <span class="sello" aria-hidden="true">LSC</span>
+  {%- comment -%} Miniatura limpia con nuestro botón; el reproductor de YouTube se carga al pulsar {%- endcomment %}
+  {% include video-lite.html id=yt_id titulo=v_titulo %}
 </div>
 {%- else -%}
 <div class="video video--pendiente {{ include.clase }}" role="img" aria-label="{{ v_titulo | escape }}: video pendiente">
