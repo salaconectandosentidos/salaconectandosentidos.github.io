@@ -42,7 +42,7 @@ seccion: sorda
       </li>
       {%- endfor %}
     </ul>
-    <p class="aviso" data-sin-resultados hidden>Aún no hay videos en esta categoría.</p>
+    <p class="aviso" data-sin-resultados data-texto-todos="Aún no hay videos publicados. Muy pronto encontrarás aquí contenido en LSC." data-texto-categoria="Aún no hay videos en esta categoría."{% if cs.videos.size > 0 %} hidden{% endif %}>{% if cs.videos.size > 0 %}Aún no hay videos en esta categoría.{% else %}Aún no hay videos publicados. Muy pronto encontrarás aquí contenido en LSC.{% endif %}</p>
   </div>
 </section>
 

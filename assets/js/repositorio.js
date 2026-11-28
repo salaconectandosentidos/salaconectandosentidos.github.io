@@ -2,13 +2,12 @@
 (function () {
   'use strict';
   var items = Array.prototype.slice.call(document.querySelectorAll('[data-sena]'));
-  if (!items.length) return;
-
   var filtros = document.querySelectorAll('.filtro');
   var titulo = document.querySelector('[data-repo-titulo]');
   var conteo = document.querySelector('[data-repo-conteo]');
   var vacio = document.querySelector('[data-repo-vacio]');
   var vacioQ = document.querySelector('[data-repo-q]');
+  var pronto = document.querySelector('[data-repo-pronto]');
   var form = document.querySelector('[data-repo-buscar]');
   var input = form && form.querySelector('input');
   var ficha = document.getElementById('ficha-sena');
@@ -41,7 +40,8 @@
     });
     titulo.textContent = q ? 'Resultados de búsqueda' : (!estado.area ? 'Todas las áreas' : (estado.sub ? estado.area + ' › ' + estado.sub : estado.area));
     conteo.textContent = visibles + (visibles === 1 ? ' seña' : ' señas');
-    vacio.hidden = visibles > 0;
+    vacio.hidden = visibles > 0 || !q;
+    if (pronto) pronto.hidden = visibles > 0 || !!q;
     if (vacioQ) vacioQ.textContent = estado.q;
   }
 

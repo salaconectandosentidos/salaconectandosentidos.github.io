@@ -236,7 +236,11 @@
           it.hidden = !ver;
           if (ver) visibles++;
         });
-        if (vacio) vacio.hidden = visibles > 0;
+        if (vacio) {
+          vacio.hidden = visibles > 0;
+          var txt = f ? vacio.dataset.textoCategoria : vacio.dataset.textoTodos;
+          if (txt) vacio.textContent = txt;
+        }
       });
     });
   });

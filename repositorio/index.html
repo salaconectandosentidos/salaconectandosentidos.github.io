@@ -52,6 +52,7 @@ scripts:
         <span class="texto-suave" data-repo-conteo>{{ senas | size }} señas</span>
       </div>
 
+      <p class="aviso" data-repo-pronto{% if senas.size > 0 %} hidden{% endif %}>Próximamente encontrarás aquí las señas en LSC. Estamos preparando los videos.</p>
       <p class="aviso" data-repo-vacio hidden>No encontramos «<span data-repo-q></span>» en el repositorio. Eso no significa que la seña no exista: prueba otra palabra o explora un área.</p>
 
       <ul class="rejilla-senas">
