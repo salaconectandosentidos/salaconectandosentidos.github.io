@@ -4,11 +4,12 @@ bienvenida_texto: Señas de términos académicos organizadas por área y subár
 areas:
   - nombre: Ingeniería
     subareas:
+      - Fundamentos
       - Electrónica
       - Comunicación y Señales
-      - Conceptos
+      - Programación
   - subareas:
-      - Matemáticas fundamentales
+      - Fundamentos
       - Cálculo Diferencial
       - Cálculo Integral
       - Cálculo Vectorial
