@@ -104,6 +104,7 @@ collections:
         file: _data/curso.yml
         fields:
           - { label: "Video de bienvenida (YouTube)", name: bienvenida_video, widget: string, required: false }
+          - { label: "Video de bienvenida (archivo .mp4, recomendado)", name: bienvenida_video_archivo, widget: file, required: false, media_folder: /assets/video/secciones, public_folder: /assets/video/secciones, hint: "Video .mp4 que se muestra en el sitio sin marcas de YouTube. Si lo dejas vacío, se usa el enlace de YouTube." }
           - { label: "Texto de bienvenida en español", name: bienvenida_texto, widget: text }
           - label: "Niveles"
             name: niveles
@@ -119,6 +120,7 @@ collections:
         file: _data/comunidad_sorda.yml
         fields:
           - { label: "Video de bienvenida (YouTube)", name: bienvenida_video, widget: string, required: false }
+          - { label: "Video de bienvenida (archivo .mp4, recomendado)", name: bienvenida_video_archivo, widget: file, required: false, media_folder: /assets/video/secciones, public_folder: /assets/video/secciones, hint: "Video .mp4 que se muestra en el sitio sin marcas de YouTube. Si lo dejas vacío, se usa el enlace de YouTube." }
           - { label: "Texto de bienvenida en español", name: bienvenida_texto, widget: text }
           - { label: "Categorías de videos", name: categorias, widget: list, hint: "Ej.: Curiosidades, Cultura Sorda, Historia…" }
           - label: "Videos"
@@ -153,6 +155,7 @@ collections:
         file: _data/areas.yml
         fields:
           - { label: "Video «Cómo usar el repositorio» (YouTube)", name: video_bienvenida, widget: string, required: false }
+          - { label: "Video «Cómo usar el repositorio» (archivo .mp4, recomendado)", name: video_bienvenida_archivo, widget: file, required: false, media_folder: /assets/video/secciones, public_folder: /assets/video/secciones, hint: "Video .mp4 que se muestra en el sitio sin marcas de YouTube. Si lo dejas vacío, se usa el enlace de YouTube." }
           - { label: "Texto de bienvenida en español", name: bienvenida_texto, widget: text }
           - label: "Áreas"
             name: areas
@@ -185,6 +188,7 @@ collections:
         file: _data/verificacion.yml
         fields:
           - { label: "Video explicativo (YouTube)", name: video, widget: string, required: false }
+          - { label: "Video explicativo (archivo .mp4, recomendado)", name: video_archivo, widget: file, required: false, media_folder: /assets/video/secciones, public_folder: /assets/video/secciones, hint: "Video .mp4 que se muestra en el sitio sin marcas de YouTube. Si lo dejas vacío, se usa el enlace de YouTube." }
           - { label: "Texto en español", name: texto, widget: text }
           - label: "Estudiantes"
             name: estudiante
@@ -224,7 +228,9 @@ collections:
           - { label: "Logo UTP (blanco)", name: logo_utp_blanco, widget: image, media_folder: /assets/img/logos, public_folder: /assets/img/logos }
           - { label: "Logo de la Sala (blanco)", name: logo_sala_blanco, widget: image, media_folder: /assets/img/logos, public_folder: /assets/img/logos }
           - { label: "Video de bienvenida (YouTube)", name: video_bienvenida, widget: string, required: false }
+          - { label: "Video de bienvenida (archivo .mp4, recomendado)", name: video_bienvenida_archivo, widget: file, required: false, media_folder: /assets/video/secciones, public_folder: /assets/video/secciones, hint: "Video .mp4 que se muestra en el sitio sin marcas de YouTube. Si lo dejas vacío, se usa el enlace de YouTube." }
           - { label: "Video «¿Qué es la Sala?» (YouTube)", name: video_que_es, widget: string, required: false }
+          - { label: "Video «¿Qué es la Sala?» (archivo .mp4, recomendado)", name: video_que_es_archivo, widget: file, required: false, media_folder: /assets/video/secciones, public_folder: /assets/video/secciones, hint: "Video .mp4 que se muestra en el sitio sin marcas de YouTube. Si lo dejas vacío, se usa el enlace de YouTube." }
           - { label: "Texto «¿Qué es la Sala?»", name: texto_que_es, widget: text }
           - { label: "Última actualización (texto libre)", name: ultima_actualizacion, widget: string, required: false }
 
@@ -244,6 +250,7 @@ collections:
             fields:
               - { label: "Título de la sección", name: titulo, widget: string, hint: "Ej.: Cursos de formación" }
               - { label: "Video en LSC (YouTube)", name: video, widget: string, required: false }
+              - { label: "Video en LSC (archivo .mp4, recomendado)", name: video_archivo, widget: file, required: false, media_folder: /assets/video/secciones, public_folder: /assets/video/secciones, hint: "Video .mp4 que se muestra en el sitio sin marcas de YouTube. Si lo dejas vacío, se usa el enlace de YouTube." }
               - { label: "Texto en español", name: texto, widget: text }
               - label: "Talleres"
                 name: items

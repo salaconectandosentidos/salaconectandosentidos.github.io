@@ -1,13 +1,26 @@
 {%- comment -%}
   Reproductor de video en LSC.
-  Uso: {% include video.html id=page.video titulo="Bienvenida en LSC" %}
+  Uso: {% include video.html id=page.video archivo=page.video_archivo titulo="Bienvenida en LSC" %}
+  Si hay archivo (.mp4 propio) se usa ese; si no, el de YouTube.
   Muestra la miniatura del video con el botón de reproducir (sin el título, el canal
   ni los botones de YouTube); al pulsarlo se carga el reproductor.
   Si no hay video todavía, muestra un recuadro "video pendiente".
 {%- endcomment -%}
 {%- include yt-id.html valor=include.id -%}
 {%- assign v_titulo = include.titulo | default: "Video en LSC" -%}
-{%- if yt_id != "" -%}
+{%- if include.archivo and include.archivo != "" -%}
+{%- comment -%} Video propio (.mp4): solo el video, sin marcas de ninguna plataforma.
+  Si existe una imagen .jpg con el mismo nombre, se usa como portada. {%- endcomment -%}
+{%- assign v_portada = include.archivo | replace: ".mp4", ".jpg" -%}
+{%- assign v_portada_existe = site.static_files | where: "path", v_portada | first -%}
+<div class="video video--propio {{ include.clase }}" data-video-propio>
+  <video src="{{ include.archivo | relative_url }}#t=0.1"{% if v_portada_existe %} poster="{{ v_portada | relative_url }}"{% endif %} preload="metadata" playsinline aria-label="{{ v_titulo | escape }}"></video>
+  <span class="sello" aria-hidden="true">LSC</span>
+  <button type="button" class="video__play" aria-label="Reproducir: {{ v_titulo | escape }}">
+    <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+  </button>
+</div>
+{%- elsif yt_id != "" -%}
 <div class="video {{ include.clase }}">
   {%- comment -%} Miniatura limpia con nuestro botón; el reproductor de YouTube se carga al pulsar {%- endcomment %}
   {% include video-lite.html id=yt_id titulo=v_titulo %}

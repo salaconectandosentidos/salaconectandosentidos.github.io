@@ -55,6 +55,7 @@ espacio_sensorial:
 talleres:
   titulo: "Talleres de formación"
   video: "https://youtu.be/vEKSKDJJixc"
+  video_archivo: "/assets/video/secciones/inicio-talleres.mp4"
   texto: "La Sala ofrece talleres de sensibilización en Lengua de Señas Colombiana y en sistema braille, para que la comunidad universitaria se acerque a otras formas de comunicación accesible. Son cursos de 40 horas por semestre."
   items:
     - titulo: Taller de Lengua de Señas Colombiana

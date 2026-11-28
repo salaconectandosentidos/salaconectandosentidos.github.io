@@ -242,3 +242,26 @@
   });
 
 })();
+
+
+/* ── Videos propios (.mp4) de las secciones ──────────────── */
+(function () {
+  document.querySelectorAll('[data-video-propio]').forEach(function (caja) {
+    var v = caja.querySelector('video');
+    var b = caja.querySelector('.video__play');
+    if (!v || !b) return;
+    b.addEventListener('click', function () {
+      v.controls = true;
+      var p = v.play();
+      if (p && p.catch) p.catch(function () {});
+      v.focus();
+    });
+    v.addEventListener('play', function () { caja.classList.add('reproduciendo'); });
+    v.addEventListener('ended', function () {
+      caja.classList.remove('reproduciendo');
+      v.controls = false;
+      if (document.fullscreenElement) document.exitFullscreen();
+      b.focus();
+    });
+  });
+})();
