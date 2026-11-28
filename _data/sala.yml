@@ -1,20 +1,22 @@
-# Contenido institucional de la Sala (fuente: Reseña histórica de la Sala Conectando Sentidos).
-# Se edita desde el panel: Configuración › La Sala: historia y acompañamientos
-
-# Foto que acompaña la historia (opcional) y su pie de foto
 historia_foto: /assets/img/sala/martha-lucia-villabona.jpg
 historia_foto_pie: Martha Lucía Villabona, impulsora de la Sala Conectando Sentidos.
-
 historia:
-  - "La Sala Conectando Sentidos surgió en 2017 por iniciativa de la profesional Martha Lucía Villabona, como un proyecto articulado entre diferentes dependencias de la universidad. A partir de diagnósticos sobre las necesidades de los estudiantes, se vio la importancia de crear un espacio especializado basado en la integración de los sentidos."
-  - "Con el tiempo se consolidó como un espacio pedagógico y terapéutico, con herramientas para estimular la vista, el oído, el tacto, el olfato y la propiocepción. Hoy es un referente institucional en inclusión y atención diferencial, y apoya procesos académicos, psicosociales y de orientación para estudiantes, docentes y personal administrativo."
-  - "La Sala sigue incorporando nuevas metodologías, tecnologías y enfoques interdisciplinarios, como parte del compromiso de la UTP con la formación integral, la equidad y el respeto por la diversidad."
-
-# Encabezado de "A quién acompañamos": video en LSC (enlace o ID de YouTube) y su texto en español
+  - La Sala Conectando Sentidos surgió en 2017 por iniciativa de la profesional
+    Martha Lucía Villabona, como un proyecto articulado entre diferentes
+    dependencias de la universidad. A partir de diagnósticos sobre las
+    necesidades de los estudiantes, se vio la importancia de crear un espacio
+    especializado basado en la integración de los sentidos.
+  - Con el tiempo se consolidó como un espacio pedagógico y terapéutico, con
+    herramientas para estimular la vista, el oído, el tacto, el olfato y la
+    propiocepción. Hoy es un referente institucional en inclusión y atención
+    diferencial, y apoya procesos académicos, psicosociales y de orientación
+    para estudiantes, docentes y personal administrativo.
+  - La Sala sigue incorporando nuevas metodologías, tecnologías y enfoques
+    interdisciplinarios, como parte del compromiso de la UTP con la formación
+    integral, la equidad y el respeto por la diversidad.
 acompanamos_video: ""
-acompanamos_texto: La Sala acompaña a estudiantes con distintas condiciones y estilos de aprendizaje.
-
-# A quién acompaña la Sala. "url" es opcional: si la población tiene su propia sección.
+acompanamos_texto: La Sala acompaña a estudiantes con distintas condiciones y
+  estilos de aprendizaje.
 poblaciones:
   - titulo: Comunidad Sorda
     texto: Estudiantes sordos o con hipoacusia.
@@ -44,23 +46,23 @@ poblaciones:
       - Adaptaciones pedagógicas y evaluativas.
       - Refuerzo en lectura, escritura y cálculo.
       - Herramientas tecnológicas y acompañamiento personalizado.
-
-# Lo que el espacio sensorial ofrece a todas las poblaciones
 espacio_sensorial:
   - Estimulación sensorial controlada
   - Regulación emocional
   - Mejor concentración
   - Menos estrés y ansiedad
-
 talleres:
-  titulo: "Talleres de formación"
-  video: "https://youtu.be/vEKSKDJJixc"
-  video_archivo: "/assets/video/secciones/inicio-talleres.mp4"
-  texto: "La Sala ofrece talleres de sensibilización en Lengua de Señas Colombiana y en sistema braille, para que la comunidad universitaria se acerque a otras formas de comunicación accesible. Son cursos de 40 horas por semestre."
+  titulo: Cursos de formación
+  video: https://youtu.be/vEKSKDJJixc
+  video_archivo: /assets/video/secciones/inicio-talleres.mp4
+  texto: La Sala Conectando Sentidos cuenta con cursos de Lengua de Señas
+    Colombiana y sistema braille, para que la comunidad universitaria se acerque
+    a otras formas de comunicación accesible. Son cursos de 40 horas por
+    semestre.
   items:
-    - titulo: Taller de Lengua de Señas Colombiana
-      texto: Sensibilización en Lengua de Señas Colombiana para la comunidad universitaria.
-      inscripcion: ""   # enlace del formulario de inscripción
-    - titulo: Taller de sistema braille
+    - titulo: Curso de Lengua de Señas Colombiana
+      texto: Lengua de Señas Colombiana para la comunidad universitaria.
+      inscripcion: ""
+    - titulo: Curso de sistema braille
       texto: Lectura y escritura en braille para la comunidad universitaria.
-      inscripcion: ""   # enlace del formulario de inscripción
+      inscripcion: ""
